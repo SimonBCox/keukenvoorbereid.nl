@@ -78,9 +78,8 @@ offerte van de keukenzaak.
 ## Pagina's
 
 - https://www.keukenvoorbereid.nl/ : wat het voorwerk inhoudt en contact
-- https://www.keukenvoorbereid.nl/keuken-voorbereiden/ : wat er bij een nieuwe keuken komt kijken, wat elke keuze (eiland, afzuigkap naar buiten, Quooker, inductie, muur eruit, IKEA) aan voorwerk meebrengt, wat er klaar moet zijn voor de montage, wie betaalt als een punt niet klopt, en het stappenplan terug vanaf de leverdatum
+- https://www.keukenvoorbereid.nl/keuken-voorbereiden/ : wat er bij een nieuwe keuken komt kijken, wat elke keuze (eiland, afzuigkap naar buiten, Quooker, inductie, muur eruit, IKEA inclusief METOD-maten) aan voorwerk meebrengt, wat er klaar moet zijn voor de montage, wie betaalt als een punt niet klopt, en het stappenplan terug vanaf de leverdatum
 - https://www.keukenvoorbereid.nl/leidingschema/ : wat een leidingschema is, hoe elke keukenzaak het noemt en wanneer je het krijgt
-- https://www.keukenvoorbereid.nl/ikea-keuken-voorbereiden/ : wat IKEA en de montagepartner verwachten voordat de keuken komt, en wat een METOD-kast vraagt van de muur
 - https://www.keukenvoorbereid.nl/quooker-aansluiten/ : wat er voor een Quooker in het spoelkastje moet zitten: koud water, hoekstopkraan, stopcontact en de vrije zone onder het blad
 - https://www.keukenvoorbereid.nl/afzuigkap-naar-buiten/ : een afzuigkap naar buiten: de regel uit het Bbl, diameter, de spouw, terugslagklep, mechanische ventilatie en toestemming
 - https://www.keukenvoorbereid.nl/kookeiland/ : water, afvoer en stroom naar een kookeiland: afschot en lengte volgens NEN 3215, kruipruimte of sleuf, eilandkap of afzuiging in de plaat
@@ -102,4 +101,4 @@ offerte van de keukenzaak.
 - MAREE Aanneming B.V., de uitvoering (KvK 74031937): https://www.aannemingmaree.nl/
 - Cox Constructieadvies, contact, prijs en constructie (KvK 86134191): https://www.coxadvies.nl/
 
-Bijgewerkt 9 november 2026.
+Bijgewerkt 16 december 2026.
