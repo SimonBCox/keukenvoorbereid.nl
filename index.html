@@ -28,7 +28,7 @@
       "slogan": "De keuken koop jij, het voorwerk doen wij",
       "founder": [
         { "@type": "Person", "name": "Jordy Maree", "jobTitle": "Aannemer", "worksFor": { "@type": "Organization", "name": "MAREE Aanneming", "url": "https://www.aannemingmaree.nl/" } },
-        { "@type": "Person", "name": "Simon Cox", "honorificPrefix": "ir.", "jobTitle": "Constructeur", "worksFor": { "@type": "Organization", "name": "Cox Constructieadvies", "url": "https://www.coxadvies.nl/" } }
+        { "@type": "Person", "@id": "https://www.coxadvies.nl/#simon-cox", "name": "Simon Cox", "honorificPrefix": "ir.", "jobTitle": "Constructeur", "worksFor": { "@type": "Organization", "@id": "https://www.coxadvies.nl/#bedrijf", "name": "Cox Constructieadvies", "url": "https://www.coxadvies.nl/" } }
       ],
       "url": "https://www.keukenvoorbereid.nl/",
       "sameAs": [
@@ -143,6 +143,22 @@
         "@type": "Audience",
         "audienceType": "Particulieren met een nieuwe keuken"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.keukenvoorbereid.nl/#pagina",
+      "url": "https://www.keukenvoorbereid.nl/",
+      "name": "Keuken laten voorbereiden door een keukenvoorbereider",
+      "inLanguage": "nl-NL",
+      "dateModified": "2026-12-26",
+      "isPartOf": { "@id": "https://www.keukenvoorbereid.nl/#website" },
+      "about": { "@id": "https://www.keukenvoorbereid.nl/#bedrijf" },
+      "mentions": [
+        { "@type": "Organization", "@id": "https://www.draagmuurkoning.nl/#bedrijf", "name": "De Draagmuurkoning", "url": "https://www.draagmuurkoning.nl/" },
+        { "@type": "Organization", "@id": "https://www.coxadvies.nl/#bedrijf", "name": "Cox Constructieadvies", "url": "https://www.coxadvies.nl/" },
+        { "@type": "Organization", "name": "MAREE Aanneming", "url": "https://www.aannemingmaree.nl/" },
+        { "@type": "Organization", "name": "R. Peters Bouwadvies", "url": "https://rpetersbouwadvies.nl/" }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -274,7 +290,7 @@
     <div class="binnen">
       <div class="kopregel">
         <p class="maat">werkwijze</p>
-        <h2>Van de sloop tot het schakelmateriaal.</h2>
+        <h2>Voorbereiding keuken: van sloop tot schakelmateriaal.</h2>
         <p>Hoeveel werkdagen het zijn, hoor je samen met de prijs.</p>
       </div>
       <ol class="stappen6">
